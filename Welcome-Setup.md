@@ -1,5 +1,3 @@
-# Welcome Setup
-
 _This page does not show a prefix, you will need to prefix your own servers prefix to these commands._
 
 Getting your welcome channel setup is easy, in most cases the bot can automatically figure out what channel you have intended for welcome messages. **Note**: If you are using Discord's welcome messages, keep them enabled before using the `auto` mode and it'll detect this for you.
