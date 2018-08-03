@@ -9,7 +9,7 @@
 | shoot   |      *     | (@mention)| Shoot the mentioned user.                              |
 | choke   |      *     | (@mention)| Choke the mentioned user.                              |
 | profile |      *     | (@mention)| View own or other person's profile.                    |
-| dice    |      *     | [configuration | Roll a dice using dice notation.                  |
+| dice    |      *     | [dice notation]| Roll a dice using dice notation.                  |
 
 ### Staff Commands
 
