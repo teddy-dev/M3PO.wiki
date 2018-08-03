@@ -1,5 +1,7 @@
 Welcome to the Lana-bot wiki!
 
+Lana-bot is the working title for the bot. A release name will be available at a later time.
+
 ### FAQs
 
 **How do I securely setup kick and ban?**  
