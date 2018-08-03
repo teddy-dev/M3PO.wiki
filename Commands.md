@@ -25,6 +25,6 @@
 | Command | Permission |   Params  | Description                                            |
 |:-------:|:----------:|:---------:|--------------------------------------------------------|
 | prefix  | Manage Server | [prefix] | Update the bot's command prefix in the server. |
-| roles   | Manage Server | see roles setup | Manage assignable roles. |
-| welcome | Manage Server | see welcome setup | Manage the server's welcome system. |
-| botlogs | Manage Server | see botlogs setup | Manage the use of the bot logging system.
+| roles   | Manage Server | [see roles setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage assignable roles. |
+| welcome | Manage Server | [see welcome setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Welcome-Setup) | Manage the server's welcome system. |
+| botlogs | Manage Server | [see botlogs setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage the use of the bot logging system.
