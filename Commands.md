@@ -1,0 +1,30 @@
+### Public Commands
+
+| Command | Permission |   Params  | Description                                            |
+|:-------:|:----------:|:---------:|--------------------------------------------------------|
+| help    |      *     | (command) | Get a list of commands or display a command help page. |
+| ping    |      *     |           | See the latency of the bot.                            |
+| hug     |      *     | (@mention)| Hug the mention user                                   |
+| kiss    |      *     | (@mention)| Kiss the mentioned user,                               |
+| shoot   |      *     | (@mention)| Shoot the mentioned user.                              |
+| choke   |      *     | (@mention)| Choke the mentioned user.                              |
+| profile |      *     | (@mention)| View own or other person's profile.                    |
+
+### Staff Commands
+
+| Command | Permission |   Params  | Description                                            |
+|:-------:|:----------:|:---------:|--------------------------------------------------------|
+| punishments | Manage Roles | [@mention/id] | View a users's punishment history. |
+| warn | Manage Roles | [@mention] [reason] | Warn a user. |
+| kick    | Manage Roles | [@mention] [reason] | Kick a user from the server. |
+| ban | Manage Roles | [@mention] [reason] | Bans a user from the server. |
+| prune | 
+
+### Server Configuration Commands
+
+| Command | Permission |   Params  | Description                                            |
+|:-------:|:----------:|:---------:|--------------------------------------------------------|
+| prefix  | Manage Server | [prefix] | Update the bot's command prefix in the server. |
+| roles   | Manage Server | see roles setup | Manage assignable roles. |
+| welcome | Manage Server | see welcome setup | Manage the server's welcome system. |
+| botlogs | Manage Server | see botlogs setup | Manage the use of the bot logging system.
