@@ -1,5 +1,3 @@
-# Role Setup
-
 _This page does not show a prefix, you will need to prefix your own servers prefix to these commands._
 
 In order to begin, create a channel and send a message like:
