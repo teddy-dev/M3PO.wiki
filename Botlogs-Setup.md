@@ -1,5 +1,3 @@
-# Botlogs Setup
-
 _This page does not show a prefix, you will need to prefix your own servers prefix to these commands._
 
 You can have the bot log when certain events occur within your server for effective moderation and response. The following events are logged:
