@@ -9,6 +9,7 @@
 | shoot   |      *     | (@mention)| Shoot the mentioned user.                              |
 | choke   |      *     | (@mention)| Choke the mentioned user.                              |
 | profile |      *     | (@mention)| View own or other person's profile.                    |
+| dice    |      *     | [configuration | Roll a dice using dice notation.                  |
 
 ### Staff Commands
 
@@ -18,7 +19,7 @@
 | warn | Manage Roles | [@mention] [reason] | Warn a user. |
 | kick    | Manage Roles | [@mention] [reason] | Kick a user from the server. |
 | ban | Manage Roles | [@mention] [reason] | Bans a user from the server. |
-| prune | 
+| prune | Manage Messages | [amount] | Bulk delete messages from a channel. |
 
 ### Server Configuration Commands
 
