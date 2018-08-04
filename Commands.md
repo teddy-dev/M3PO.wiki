@@ -8,6 +8,7 @@
 | kiss    |      *     | (@mention)| Kiss the mentioned user,                               |
 | shoot   |      *     | (@mention)| Shoot the mentioned user.                              |
 | choke   |      *     | (@mention)| Choke the mentioned user.                              |
+| porg    |      *     |           | Get a random gif of a porg in chat.                    |
 | profile |      *     | (@mention)| View own or other person's profile.                    |
 | leaderboard | * | | View the top users globally |
 | dice    |      *     | [dice notation]| Roll a dice using dice notation.                  |
