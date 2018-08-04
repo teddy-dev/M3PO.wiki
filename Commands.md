@@ -11,7 +11,7 @@
 | porg    |      *     |           | Get a random gif of a porg in chat.                    |
 | profile |      *     | (@mention)| View own or other person's profile.                    |
 | leaderboard | * | | View the top users globally |
-| dice    |      *     | [dice notation]| Roll a dice using dice notation.                  |
+| dice    |      *     | [dice notation]| Roll a dice using [dice notation.](https://en.wikipedia.org/wiki/Dice_notation)                  |
 | me      |      *     |            | View some basic information such as roles & join date. |
 | swinfo  |       *    | [Type] [Search] | Look up some information about the Star Wars universe. Types: films, people, planets, species, starships, vehicles.  |
 
