@@ -12,5 +12,5 @@ You do not actually need a user to be in a channel to mention them. You can forc
 
 Another way to do this, is get the ID of a user by following [this guide](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-). Once you have the id, in chat send `<@ID>`. For example, my ID is `98789613388177408` so I could be mentioned using `<@98789613388177408>`.
 
-**How do I securely setup kick and ban?**  
-Remove the permission `Kick Members` and `Ban Members` from your admins. The bot will ensure they have permission first, then execute the action itself. _Why?_ Discord's Kick Members persmission enables access to Prune which can mass remove members very easily, with no way to prevent abuse. The permission for kick and ban is reworked as `Manage Roles`.
+**What is the best way to setup permissions for Staff after adding this bot?**  
+Remove the permission `Kick Members` and `Ban Members` from your admins. _Why?_ Discord's Kick Members persmission enables access to Prune which can mass remove members very easily, with no way to prevent abuse. The permission for kick and ban is reworked as `Manage Roles` and the bot itself will actually handle the kicking and banning. Don't worry, in the audit log reason the admin who issued a ban along with the reason will appear.
