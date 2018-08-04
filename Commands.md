@@ -9,7 +9,10 @@
 | shoot   |      *     | (@mention)| Shoot the mentioned user.                              |
 | choke   |      *     | (@mention)| Choke the mentioned user.                              |
 | profile |      *     | (@mention)| View own or other person's profile.                    |
+| leaderboard | * | | View the top users globally |
 | dice    |      *     | [dice notation]| Roll a dice using dice notation.                  |
+| me      |      *     |            | View some basic information such as roles & join date. |
+| swinfo  |       *    | [Type] [Search] | Look up some information about the Star Wars universe. |
 
 ### Staff Commands
 
@@ -20,6 +23,7 @@
 | kick    | Manage Roles | [@mention] [reason] | Kick a user from the server. |
 | ban | Manage Roles | [@mention] [reason] | Bans a user from the server. |
 | prune | Manage Messages | [amount] | Bulk delete messages from a channel. |
+| id | Manage Messages | [any mention] | Get the ID of a channel, user, or role. |
 
 ### Server Configuration Commands
 
