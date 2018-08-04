@@ -18,7 +18,7 @@ Next, set the channel up as the roles channel by using `roles channel [#mention 
 
 Don't want to use the new and flashy reaction based automatic role assignment system? You can use the legacy, command based system easily. 
 
-To begin, as you would before create a channel where the roles command should be used. Once you have this, use the `roles channel [#mention channel]` command to set that channel. Before adding roles, enable the Legacy system be using `roles legacy`. Once you've done this, you should get a confirmation that the legacy system is enabled. You can now add and remove as needed.
+To begin, as you would before create a channel where the roles command should be used. Once you have this, use the `roles channel [#mention channel]` command as you would normally. Before adding roles, enable the Legacy system be using `roles legacy`. Once you've done this, you should get a confirmation that the legacy system is enabled. You can now add and remove as needed.
 
 **Want to upgrade from legacy?**  
 Ready to go modern? Empty the channel you have setup for roles, and send a message from the original directions. Disable the legacy system by retyping the command `roles legacy`. After this, use the command `roles rebuild` and the bot will "rebuild" the roles channel with the embeds.
