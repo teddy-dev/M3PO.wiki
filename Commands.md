@@ -12,7 +12,7 @@
 | leaderboard | * | | View the top users globally |
 | dice    |      *     | [dice notation]| Roll a dice using dice notation.                  |
 | me      |      *     |            | View some basic information such as roles & join date. |
-| swinfo  |       *    | [Type] [Search] | Look up some information about the Star Wars universe. |
+| swinfo  |       *    | [Type] [Search] | Look up some information about the Star Wars universe. Types: films, people, planets, species, starships, vehicles.  |
 
 ### Staff Commands
 
