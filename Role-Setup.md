@@ -22,3 +22,9 @@ To begin, as you would before create a channel where the roles command should be
 
 **Want to upgrade from legacy?**  
 Ready to go modern? Empty the channel you have setup for roles, and send a message from the original directions. Disable the legacy system by retyping the command `roles legacy`. After this, use the command `roles rebuild` and the bot will "rebuild" the roles channel with the embeds.
+
+
+### Roles FAQ
+
+**I deleted a role reaction, how can I get it re-added??**  
+You can use the command `roles rebuild` and all missing messages will be recreated.
