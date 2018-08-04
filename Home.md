@@ -4,6 +4,8 @@ Lana-bot is the working title for the bot. A release name will be available at a
 
 ### FAQs
 
+These questions are not specific to any feature of the bot.
+
 **How do I mention channels?**  
 You can mention a channel just as you would in another user in Discord, to do this rather than starting with `@` to mention person, start with `#` and begin typing out the channel name. As you type, an auto-complete should be available.
 
