@@ -1,6 +1,6 @@
 Welcome to the Lana-bot wiki!
 
-Lana-bot is the working title for the bot. A release name will be available at a later time. The bot is currently undergoing a closed beta phase with a public beta phase expected to occur at a later soonish date.
+Lana-bot is the working title for the bot. A release name will be available at a later time. The bot is currently undergoing a closed beta phase with a public beta phase expected to occur at a later soonish date, probably.
 
 ### FAQs
 
