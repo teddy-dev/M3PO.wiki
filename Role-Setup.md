@@ -1,5 +1,7 @@
 _This page does not show a prefix, you will need to prefix your own servers prefix to these commands._
 
+### Embed-based Reaction System
+
 In order to begin, create a channel and send a message like:
 
 ```markdown
