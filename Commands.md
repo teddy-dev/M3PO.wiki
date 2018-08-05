@@ -35,4 +35,5 @@
 | roles   | Manage Server | [see roles setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage assignable roles. |
 | welcome | Manage Server | [see welcome setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Welcome-Setup) | Manage the server's welcome system. |
 | botlogs | Manage Server | [see botlogs setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage the use of the bot logging system. |
+| inviteshield | Manage Server | [see inviteshield setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Invite-Shield-Setup) | Manage the bot's Invite Shield |
 | set | Manage Server | [see server configuration](https://github.com/TheMrT3ddy/Lana-bot/wiki/Server-Configuration) | Manage extra configuration settings in your server. |
