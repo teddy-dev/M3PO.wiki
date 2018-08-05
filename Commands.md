@@ -14,6 +14,7 @@
 | dice    |      *     | [dice notation]| Roll a dice using <a href="https://en.wikipedia.org/wiki/Dice_notation" target="_blank">dice notation.</a> |
 | me      |      *     |            | View some basic information such as roles & join date. |
 | swinfo  |       *    | [Type] [Search] | Look up some information about the Star Wars universe. Types: films, people, planets, species, starships, vehicles.  |
+| 8ball | * | [question?] | Ask the magic 8ball a question! |
 
 ### Staff Commands
 
@@ -33,4 +34,5 @@
 | prefix  | Manage Server | [prefix] | Update the bot's command prefix in the server. |
 | roles   | Manage Server | [see roles setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage assignable roles. |
 | welcome | Manage Server | [see welcome setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Welcome-Setup) | Manage the server's welcome system. |
-| botlogs | Manage Server | [see botlogs setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage the use of the bot logging system.
+| botlogs | Manage Server | [see botlogs setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage the use of the bot logging system. |
+| set | Manage Server | [see server configuration](https://github.com/TheMrT3ddy/Lana-bot/wiki/Server-Configuration) | Manage extra configuration settings in your server. |
