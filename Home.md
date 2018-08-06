@@ -1,6 +1,6 @@
-Welcome to the Lana-bot wiki!
+M-3PO is the proposed release title for the bot, it's still subject to change. 
 
-Lana-bot is the working title for the bot. A release name will be available at a later time. The bot is currently undergoing a closed beta phase with a public beta phase expected to occur at a later soonish date, probably.
+The bot is currently undergoing a closed beta phase with a public beta phase expected to occur at a later date, probably.
 
 ### FAQs
 
