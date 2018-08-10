@@ -2,7 +2,7 @@ The bot is currently undergoing a public test phase.
 
 This bot is the public version of RE-88, the bot used in r/SWTOR's Discord server as well as the Star Forge Discord. It contains some features RE-88 doesn't as well as some toned down versions of RE-88's features. It's developed with the intention of providing access to some of the powerful features RE-88 offers to the teams that use it as well as the communities it's featured in.
 
-To get started, you should begin by reading [Server Configuration](https://github.com/TheMrT3ddy/M3PO/wiki/Server-Configuration).
+To get started, you should begin by reading [Server Configuration](https://github.com/TheMrT3ddy/M3PO/wiki/Server-Configuration). Not setting up a server but want to know what M-3PO can do? Checkout the [commands page](https://github.com/TheMrT3ddy/M3PO/wiki/Commands).
 
 ### FAQs
 
