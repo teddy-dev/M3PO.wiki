@@ -32,8 +32,8 @@
 | Command | Permission |   Params  | Description                                            |
 |:-------:|:----------:|:---------:|--------------------------------------------------------|
 | prefix  | Manage Server | [prefix] | Update the bot's command prefix in the server. |
-| roles   | Manage Server | [see roles setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage assignable roles. |
-| welcome | Manage Server | [see welcome setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Welcome-Setup) | Manage the server's welcome system. |
-| botlogs | Manage Server | [see botlogs setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Role-Setup) | Manage the use of the bot logging system. |
-| inviteshield | Manage Server | [see inviteshield setup](https://github.com/TheMrT3ddy/Lana-bot/wiki/Invite-Shield-Setup) | Manage the bot's Invite Shield |
-| set | Manage Server | [see server configuration](https://github.com/TheMrT3ddy/Lana-bot/wiki/Server-Configuration) | Manage extra configuration settings in your server. |
+| roles   | Manage Server | [see Roles Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Role-Setup) | Manage assignable roles. |
+| welcome | Manage Server | [see Welcome Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Welcome-Setup) | Manage the server's welcome system. |
+| botlogs | Manage Server | [see Botlogs Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Botlogs-Setup) | Manage the use of the bot logging system. |
+| inviteshield | Manage Server | [see Invite Shield Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Invite-Shield-Setup) | Manage the bot's Invite Shield |
+| set | Manage Server | [see Server Configuration](https://github.com/TheMrT3ddy/M3PO/wiki/Server-Configuration) | Manage extra configuration settings in your server. |
