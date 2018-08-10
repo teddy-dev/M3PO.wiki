@@ -22,7 +22,7 @@ The invite shield is an auto-moderation tool which prevents users from sending D
 
 ### Roles Setup
 
-You can allow members of your server to give themselves roles without needing a staff member. All they need to do is tap or click a reaction. The guide on it's configuration is available [here](https://github.com/TheMrT3ddy/M3PO/wiki/Role-Setup).
+You can allow members of your server to give themselves roles without needing a staff member. All they need to do is tap or click a reaction. The guide on it's configuration is available [here](https://github.com/TheMrT3ddy/M3PO/wiki/Roles-Setup).
 
 ### Finally
 
