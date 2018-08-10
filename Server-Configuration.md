@@ -2,7 +2,7 @@ _This page does not show a prefix, you will need to prefix your own servers pref
 
 ### Setting up your prefix
 
-By default, the prefix is `m:` and you can change this at anytime by using `m:prefix [new prefix]`. For example using `m:prefix m!` would make the prefix `m!command`. You can also mention the bot at any time to use this command, example `@M-3PO prefix m!` would have the same effect.
+By default, the prefix is `m:` and you can change this at anytime by using `prefix [new prefix]`. For example using `prefix m!` would make the prefix `m!command`. You can also mention the bot at any time to use this command, example `@M-3PO prefix m!` would have the same effect.
 
 ### Disable leveling
 
