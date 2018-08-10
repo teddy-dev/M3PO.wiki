@@ -1,10 +1,10 @@
-M-3PO is the proposed release title for the bot, it's still subject to change. 
+The bot is currently undergoing a public test phase.
 
-The bot is currently undergoing a closed beta phase with a public beta phase expected to occur at a later date, probably.
+This bot is the public version of RE-88, the bot used in r/SWTOR's Discord server as well as the Star Forge Discord. It contains some features RE-88 doesn't as well as some toned down versions of RE-88's features. It's developed with the intention of providing access to some of the powerful features RE-88 offers to the teams that use it as well as the communities it's featured in.
 
 ### FAQs
 
-These questions are not specific to any feature of the bot.
+These cover some general concepts used in this guide.
 
 **How do I mention channels?**  
 You can mention a channel just as you would in another user in Discord, to do this rather than starting with `@` to mention person, start with `#` and begin typing out the channel name. As you type, an auto-complete should be available.
