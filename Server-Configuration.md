@@ -16,6 +16,10 @@ Modmail allows users of your server to send direct messages to the bot and have 
 
 Botlogs allow you to get detailed information about actions occurring in your server. You can read a detailed guide on setting them up on the [Botlogs Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Botlogs-Setup) page.
 
+### Welcome / Leaving Messages
+
+This system tells the bot to greet users as they arrive, and/or notify users when a user leaves. You can read the guide on setting this up [here](https://github.com/TheMrT3ddy/M3PO/wiki/Welcome-Setup).
+
 ### Invite Shield
 
 The invite shield is an auto-moderation tool which prevents users from sending Discord invite links within your server. You can read the guide on the [Invite Shield Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Invite-Shield-Setup) page.
