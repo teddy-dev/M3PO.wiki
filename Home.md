@@ -18,3 +18,7 @@ Another way to do this, is get the ID of a user by following [this guide](https:
 
 **What is the best way to setup permissions for Staff after adding this bot?**  
 Remove the permission `Kick Members` and `Ban Members` from your admins. _Why?_ Discord's Kick Members persmission enables access to Prune which can mass remove members very easily, with no way to prevent abuse. The permission for kick and ban is reworked as `Manage Roles` and the bot itself will actually handle the kicking and banning. Don't worry, in the audit log reason the admin who issued a ban along with the reason will appear.
+
+### Support
+
+If you ever need assistance you can reach out to me on the [Support Discord](https://discord.gg/AECwpNy).
