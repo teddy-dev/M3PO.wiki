@@ -11,3 +11,19 @@ Don't want leveling messages to appear in your server? You can toggle them by us
 ### Modmail
 
 Modmail allows users of your server to send direct messages to the bot and have them forwarded to your staff. This feature is currently still experimental. To enable it, use `set modmail [#channel mention]`. This will automatically enable the system as well as set the channel. You can disable the system at anytime by using `set modmail disable`.
+
+### Botlogs
+
+Botlogs allow you to get detailed information about actions occurring in your server. You can read a detailed guide on setting them up on the [Botlogs Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Botlogs-Setup) page.
+
+### Invite Shield
+
+The invite shield is an auto-moderation tool which prevents users from sending Discord invite links within your server. You can read the guide on the [Invite Shield Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Invite-Shield-Setup) page.
+
+### Roles Setup
+
+You can allow members of your server to give themselves roles without needing a staff member. All they need to do is tap or click a reaction. The guide on it's configuration is available [here](https://github.com/TheMrT3ddy/M3PO/wiki/Role-Setup).
+
+### Finally
+
+Take a look at the [commands page](https://github.com/TheMrT3ddy/M3PO/wiki/Commands) for what else you can do!
