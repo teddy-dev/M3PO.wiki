@@ -37,4 +37,4 @@
 | botlogs | Manage Server | [see Botlogs Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Botlogs-Setup) | Manage the use of the bot logging system. |
 | inviteshield | Manage Server | [see Invite Shield Setup](https://github.com/TheMrT3ddy/M3PO/wiki/Invite-Shield-Setup) | Manage the bot's Invite Shield |
 | set | Manage Server | [see Server Configuration](https://github.com/TheMrT3ddy/M3PO/wiki/Server-Configuration) | Manage extra configuration settings in your server. |
-| devtracker | Manage Server | [mention channel] | TBA |
+| devtracker | Manage Server | [see DevTracker Integration](https://github.com/TheMrT3ddy/M3PO/wiki/DevTracker-Integration) | Configure DevTracker |
