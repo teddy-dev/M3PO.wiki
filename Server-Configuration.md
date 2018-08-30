@@ -28,6 +28,10 @@ The invite shield is an auto-moderation tool which prevents users from sending D
 
 You can allow members of your server to give themselves roles without needing a staff member. All they need to do is tap or click a reaction. The guide on it's configuration is available [here](https://github.com/TheMrT3ddy/M3PO/wiki/Roles-Setup).
 
+### Starboard Setup
+
+Let your member's messages and art be recognized by using a Starboard. You can read the guide on setting up a starboard [here](https://github.com/TheMrT3ddy/M3PO/wiki/Starboard).
+
 ### Finally
 
 Take a look at the [commands page](https://github.com/TheMrT3ddy/M3PO/wiki/Commands) for what else you can do!
