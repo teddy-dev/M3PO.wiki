@@ -1,4 +1,4 @@
-The bot is currently undergoing a public test phase.
+The bot is currently undergoing a public test phase. You can keep track of changes as fixes using the [changelog](https://headwayapp.co/m-3po-changelog).
 
 This bot is the public version of RE-88, the bot used in r/SWTOR's Discord server as well as the Star Forge Discord. It contains some features RE-88 doesn't as well as some toned down versions of RE-88's features. It's developed with the intention of providing access to some of the powerful features RE-88 offers to the teams that use it as well as the communities it's featured in.
 
