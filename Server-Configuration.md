@@ -8,6 +8,11 @@ By default, the prefix is `m:` and you can change this at anytime by using `pref
 
 Don't want leveling messages to appear in your server? You can toggle them by using `set leveling`. *Note* as the leveling system is global, users will continue to accumulate experience and levels in your server, the only difference is level up messages will not appear, rather the messages will be DM'd to the user if they occur from a server that has them disabled.
 
+### Language
+
+_(This feature is set for release on version 0.1.13 and is not yet live.)_  
+You can set the language the bot uses in your server by using `set language [English/German/French]`. The default is English. DMs to users will be in English until the per-user localization is available at a later date.
+
 ### Modmail
 
 Modmail allows users of your server to send direct messages to the bot and have them forwarded to your staff. This feature is currently still experimental. To enable it, use `set modmail [#channel mention]`. This will automatically enable the system as well as set the channel. You can disable the system at anytime by using `set modmail disable`.
