@@ -23,4 +23,4 @@ Remove the permission `Kick Members` and `Ban Members` from your admins. _Why?_ 
 
 ### Support
 
-If you ever need assistance you can reach out to me on the [Support Discord](https://discord.gg/AECwpNy).
+If you ever need assistance you can reach out to me on the [Support Discord](https://discord.gg/SUgbgG8).
