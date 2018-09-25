@@ -26,6 +26,7 @@
 | ban | Manage Roles | [@mention] [reason] | Bans a user from the server. |
 | prune | Manage Messages | [amount] | Bulk delete messages from a channel. |
 | id | Manage Messages | [any mention] | Get the ID of a channel, user, or role. |
+| mentionable | Manage Roles | [role name] | Allows a role to be mentioned once. |
 
 ### Server Configuration Commands
 
