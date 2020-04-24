@@ -1,10 +1,14 @@
-The bot is currently undergoing a public test phase. You can keep track of changes and fixes using the [changelog](https://headwayapp.co/m-3po-changelog).
-
-This bot is the public version of RE-88, the bot used in r/SWTOR's Discord server as well as the Star Forge Discord. It contains some features RE-88 doesn't as well as some toned down versions of RE-88's features. It's developed with the intention of providing access to some of the powerful features RE-88 offers to the teams that use it as well as the communities it's featured in.
+M3PO is the public version of RE-88, the bot used in [r/SWTOR's Discord server](https://discord.gg/swtor). This bot contains some features RE-88 doesn't as well as some toned down versions of RE-88's features to fit a multi-server setup. It's developed with the intention of providing access to some of the powerful features RE-88 offers to the teams that use it as well as the communities it's featured in.
 
 You can invite the bot using the following [link](https://discordapp.com/oauth2/authorize?client_id=477853601088274442&scope=bot&permissions=8).
 
 To get started, you should begin by reading [Server Configuration](https://github.com/TheMrT3ddy/M3PO/wiki/Server-Configuration). Not setting up a server but want to know what M-3PO can do? Checkout the [commands page](https://github.com/TheMrT3ddy/M3PO/wiki/Commands).
+
+### Upcoming Changes
+
+- Migrating global leveling system to per-server leveling system. 
+- Adding per-level role assignment system per-server.
+- Adding new role-reaction system allowing multiple reactions per embed.
 
 ### FAQs
 
